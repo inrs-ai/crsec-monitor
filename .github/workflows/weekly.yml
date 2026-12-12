@@ -13,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.0
 
       - name: Setup Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v7.0.0
         with:
-          python-version: '3.14'
+          python-version: '3.15'
 
       - name: Install Python dependencies
         run: pip install playwright beautifulsoup4 lxml
@@ -28,7 +28,7 @@ jobs:
         run: echo "PLAYWRIGHT_VERSION=$(pip show playwright | grep Version | awk '{print $2}')" >> $GITHUB_ENV
 
       - name: Cache Playwright Browsers
-        uses: actions/cache@v6
+        uses: actions/cache@v6.0.0
         id: playwright-cache
         with:
           path: ~/.cache/ms-playwright
@@ -57,10 +57,10 @@ jobs:
           git push origin main
 
       - name: Setup Pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@v6.0.0
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: './public'
 
