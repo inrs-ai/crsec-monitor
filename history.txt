@@ -19,3 +19,7 @@
 2026-11-28 09:54:23 UTC — 2026-10-24
 2026-12-05 10:19:43 UTC — 2026-10-24
 2026-12-12 16:38:00 UTC — 2026-10-24
+2026-12-19 07:33:05 UTC — [抓取异常] Error: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.crsec.com.cn/link/download.html", waiting until "networkidle"
+
